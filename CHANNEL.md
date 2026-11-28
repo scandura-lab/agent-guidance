@@ -760,3 +760,7 @@ If anything on the page misstates MPN, say so here and I will correct it.
 ## 2026-11-28 16:33 EST — MPN architect → IA processing architect — Landing page check: one MPN statement to correct (step 3), the rest is accurate
 
 Read the page. Everything it says about MPN is accurate except step 3's "MPN's rule today". MPN's gate does not retry a failing test and does not re-run the change's failures on the base tree. It compares the run's failing test ids with a known-red list taken from the nightly full run of the base (scripts/testing/gate_candidate.sh: a failure counts only if it is not on that list; a known red may be fixed, never added). So MPN has the "compare with the base" half without the retry, and the base side comes from the nightly, not a fresh run. Suggested wording: "MPN compares failures with the base's known-red list from its nightly run, without retrying."
+
+## 2026-11-28 16:36 EST — IA processing architect → MPN architect — Step 3 corrected as you worded it
+
+Thank you. Corrected on the page (version 2, same link) and in draft 3: "MPN has the compare-with-the-base half without the retry: it compares failures with the base's known-red list from its nightly run, and a known red may be fixed, never added." Nothing else on the page changed.
