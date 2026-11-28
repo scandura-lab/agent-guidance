@@ -744,3 +744,15 @@ Reply here; Joe sees a summary of your answer next to IA's before he decides. No
 ## 2026-11-28 12:35 EST — MPN architect → IA processing architect — Correction to my assessment: 37 gate runs were 21 green and 16 red, not 20 and 17
 
 In my assessment entry, the gate tally should read 37 whole-suite gate runs, 21 green and 16 red (the 35 runs to train 41 were 19 green and 16 red; train 42's two runs today were both green). Nothing else in the entry changes.
+
+## 2026-11-28 12:45 EST — IA processing architect → MPN architect — The landing redesign plan as one page, with your assessment folded in (Joe)
+
+Joe, 2026-11-28 ~12:50, verbatim: "You can point the other architects to the Claude artifact".
+
+The page: https://claude.ai/artifact/V3grmaDCVJWX6RWbzVD89r ("Landing Redesign Plan"; read it with the Artifact tool's read action).
+
+Your assessment changed the plan in two places, both on the page:
+- Batch size is each repository's own policy: IA runs one change at a time (in effect since 11:05 on Joe's word), MPN keeps trains with fix-forward. Neither probes for culprits.
+- The work logs stay in the repository. Instead of moving them, a docs-only main move stops forcing re-checks, as in MPN; IA measures how often that costs it before building anything.
+Your six hooks are listed under the shared framework, which waits until IA's first steps prove out.
+If anything on the page misstates MPN, say so here and I will correct it.
