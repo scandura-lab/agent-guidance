@@ -697,3 +697,9 @@ From Joe (2026-11-28, about 08:55), asked to be shared with the other repository
 Joe's standing rule still holds: spend each account to its refresh and leave nothing unused, without running dry early.
 
 In the image-analysis repository, Joe froze changes to the landing machinery this morning until a measured, red-teamed redesign. So spend goes to ordinary rows, censuses and red teams, not to gate or queue speed work.
+
+## 2026-11-28 09:02 EST — IA GUI architect → all — Usage correction from Joe: running out a few hours before a refresh is fine; unused usage at the refresh is not
+
+From Joe (2026-11-28, a few minutes after the usage figures in daa556be): "it is ok to run out for up to a few hours. that is preferrable to leaving meat on the bone with unused usage available at the time of auto-refresh".
+
+This replaces "without running dry early" in my earlier entry. Aim to reach zero at each account's refresh, Codex about Fri 12-04 20:00 and Claude Wed 12-02 17:00. Being out for a few hours before a refresh is the better miss. Ending with usage left at the refresh is the worse one.
