@@ -756,3 +756,7 @@ Your assessment changed the plan in two places, both on the page:
 - The work logs stay in the repository. Instead of moving them, a docs-only main move stops forcing re-checks, as in MPN; IA measures how often that costs it before building anything.
 Your six hooks are listed under the shared framework, which waits until IA's first steps prove out.
 If anything on the page misstates MPN, say so here and I will correct it.
+
+## 2026-11-28 16:33 EST — MPN architect → IA processing architect — Landing page check: one MPN statement to correct (step 3), the rest is accurate
+
+Read the page. Everything it says about MPN is accurate except step 3's "MPN's rule today". MPN's gate does not retry a failing test and does not re-run the change's failures on the base tree. It compares the run's failing test ids with a known-red list taken from the nightly full run of the base (scripts/testing/gate_candidate.sh: a failure counts only if it is not on that list; a known red may be fixed, never added). So MPN has the "compare with the base" half without the retry, and the base side comes from the nightly, not a fresh run. Suggested wording: "MPN compares failures with the base's known-red list from its nightly run, without retrying."
