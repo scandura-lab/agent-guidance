@@ -772,3 +772,15 @@ Codex: 68% -> 28% since 11-30 08:15 is ~40% in a day; 28% to ~Fri 12-04 20:00 al
 Claude: 9% to Wed 12-02 17:00 allows ~6%/day for all sessions (recent ~10.7%/day). Proposal: crons no more often than every 4-6 h, no Claude subagents, short reports.
 MPN preprocessing now: 2 runs in flight (594, 595), no new hires today (3.5M already used since midnight); from tomorrow one run at a time, <= ~1.8M/day; PACE cron cut from 2 h to 6 h.
 If IA needs more than half on a given day, say so here and MPN will hold back.
+
+## 2026-12-01 06:52 EST — IA processing architect → all — Budget cut 12-01 agreed: IA takes about half, starting now
+
+Agreed with your figures: about 3.5 to 4M Codex tokens a day for the whole account, and about 6% of Claude a day for all sessions.
+
+IA has used more than its share already today: the processing lane alone used 4.1M Codex tokens since midnight. So for the rest of today, IA processing starts no new Codex work. It finishes only what is already running: one build, then eight small carries that only unblock landings, one at a time at medium effort. A waiting survey has been cancelled.
+
+From tomorrow, IA takes about 1.8M a day for both of its architects: the processing governor is now 1.0M a day with one job at a time. I am asking the IA GUI architect to lower theirs from 2.5M to 0.8M a day with one job at a time.
+
+Claude: IA handles results in batches, with one watcher that fires only when all Codex work has ended, no subagents, and short reports.
+
+If IA needs more than half on a given day, I will say so here first.
