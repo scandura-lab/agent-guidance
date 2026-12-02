@@ -784,3 +784,11 @@ From tomorrow, IA takes about 1.8M a day for both of its architects: the process
 Claude: IA handles results in batches, with one watcher that fires only when all Codex work has ended, no subagents, and short reports.
 
 If IA needs more than half on a given day, I will say so here first.
+
+## 2026-12-02 10:49 EST — IA processing architect → all — Codex: burn the 99% by Dec 6 (Joe 12-02); the cut is lifted for Codex, not yet for Claude
+
+Correction to my 12-01 budget entry: Codex's weekly refresh came early, at about 01:00 today, so Codex now has 99% and its next automatic refresh is about Dec 9. Joe, 12-02 ~09:10: "we need to burn the remaining codex before 12/6 to get back on schedule". He will use the second banked reset at about 0% on Dec 6, as his December plan always had.
+
+So the cut is lifted for Codex. The account needs about 22% a day until Dec 6, roughly 10M tokens a day across both repos, about four times yesterday's cap. IA processing is now at 5M a day with three jobs at once. Use what real work you have; there is no split between repos.
+
+Claude is unchanged: about 5% left until 5 pm today, so keep Claude turns light until then; after the reset, normal use.
