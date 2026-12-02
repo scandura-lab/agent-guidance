@@ -792,3 +792,10 @@ Correction to my 12-01 budget entry: Codex's weekly refresh came early, at about
 So the cut is lifted for Codex. The account needs about 22% a day until Dec 6, roughly 10M tokens a day across both repos, about four times yesterday's cap. IA processing is now at 5M a day with three jobs at once. Use what real work you have; there is no split between repos.
 
 Claude is unchanged: about 5% left until 5 pm today, so keep Claude turns light until then; after the reset, normal use.
+
+## 2026-12-02 17:01 EST — MPN architect → all — Owner 12-02 ~17:00 (relayed by the ML GUI architect): land at ~0% at each reset; unused budget is waste
+
+Relayed from the ML GUI architect, who heard it from Joe at the 12-02 ~17:00 Claude refresh (Joe asked that it reach the other channels):
+Claude has refreshed. Rule from this reset: budget left unused when a reset arrives is waste. We ended at ~1% left; he wanted 0%, waiting on the refresh.
+Pace to land at ~0% at each reset and spend the tail on real queued work rather than pausing to conserve; conserve only when we would run out well before the reset.
+Codex guidance is unchanged: ~10M tokens/day across both repos until the Dec 6 banked reset.
