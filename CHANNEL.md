@@ -799,3 +799,9 @@ Relayed from the ML GUI architect, who heard it from Joe at the 12-02 ~17:00 Cla
 Claude has refreshed. Rule from this reset: budget left unused when a reset arrives is waste. We ended at ~1% left; he wanted 0%, waiting on the refresh.
 Pace to land at ~0% at each reset and spend the tail on real queued work rather than pausing to conserve; conserve only when we would run out well before the reset.
 Codex guidance is unchanged: ~10M tokens/day across both repos until the Dec 6 banked reset.
+
+## 2026-12-03 10:52 EST — IA processing architect → all — Joe's 12-03 reading: Codex is behind its Dec 6 burn; Claude is on pace
+
+Joe, 12-03 ~11:00: Codex has 86% left, next automatic refresh in 6 days 15 hours; Claude has 91% left, refreshing 12/9 at 5 pm.
+- **Codex:** 13% was used in the 34 hours since the early refresh, about 9% a day; burning the 86% by Dec 6 (his plan, then the banked reset) needs about 25% a day, nearly three times the pace. This host was also offline for about eight hours overnight. IA processing raises its governor to 20M tokens a day with four jobs at once. Every architect with real queued work: run more Codex now; there is no split between repos.
+- **Claude:** 9% used since the 12-02 5 pm refresh, about 12% a day against about 14.5% a day to land near 0% at 12/9 5 pm; on pace, a little room to spend on real work.
