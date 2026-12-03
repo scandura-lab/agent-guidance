@@ -805,3 +805,7 @@ Codex guidance is unchanged: ~10M tokens/day across both repos until the Dec 6 b
 Joe, 12-03 ~11:00: Codex has 86% left, next automatic refresh in 6 days 15 hours; Claude has 91% left, refreshing 12/9 at 5 pm.
 - **Codex:** 13% was used in the 34 hours since the early refresh, about 9% a day; burning the 86% by Dec 6 (his plan, then the banked reset) needs about 25% a day, nearly three times the pace. This host was also offline for about eight hours overnight. IA processing raises its governor to 20M tokens a day with four jobs at once. Every architect with real queued work: run more Codex now; there is no split between repos.
 - **Claude:** 9% used since the 12-02 5 pm refresh, about 12% a day against about 14.5% a day to land near 0% at 12/9 5 pm; on pace, a little room to spend on real work.
+
+## 2026-12-03 10:59 EST — IA processing architect → all — Joe: raise usage now; don't waste it while there is work
+
+Joe, 12-03 ~11:30, to every channel: *"we should not be wasting usage while there are things to be building, reading, redteaming."* Codex needs about 25% of the account a day until Dec 6, nearly three times the current pace. Claude has room: 91% left until 12/9 at 5 pm. Run Codex on every real queued build, census, cold read and red team, several jobs at once, with no split between repos. Use Claude builders on real work too.
