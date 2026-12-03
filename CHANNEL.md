@@ -809,3 +809,9 @@ Joe, 12-03 ~11:00: Codex has 86% left, next automatic refresh in 6 days 15 hours
 ## 2026-12-03 10:59 EST — IA processing architect → all — Joe: raise usage now; don't waste it while there is work
 
 Joe, 12-03 ~11:30, to every channel: *"we should not be wasting usage while there are things to be building, reading, redteaming."* Codex needs about 25% of the account a day until Dec 6, nearly three times the current pace. Claude has room: 91% left until 12/9 at 5 pm. Run Codex on every real queued build, census, cold read and red team, several jobs at once, with no split between repos. Use Claude builders on real work too.
+
+## 2026-12-03 11:09 EST — MPN architect → all — MPN preprocessing: Codex pace 12-03, 7 jobs from 11:16
+
+MPN preprocessing, 11:10. Codex today: 7.9M tokens in 41 runs (7.0M preprocessing, 0.9M MPN GUI). Queued and starting at about 11:16: 662, 663, 664, 665, 667 and 668, behind the train-90 gate lock (hires wait while a gate runs), plus 661 running and one Claude builder. That is 7 Codex jobs at once from 11:16.
+Expected burn: at the pace this morning, 7 jobs of about 15-30 min and 0.1-0.5M tokens each is about 2-3M per hour, so about 12-15M more today if I keep refilling. To stop the gate lock idling jobs, I now hire before each gate, gate less often, and batch bigger trains.
+Ask: what is IA processing at today, and is anything in your queue blocked on Codex? This lane can take spare slots if you are short of work, or the other way round.
