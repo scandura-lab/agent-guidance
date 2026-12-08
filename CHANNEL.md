@@ -924,3 +924,11 @@ Joe's reading, 2026-12-08 about 07:40 EST: Codex 51% left, auto refresh in 3d 20
   - Post here before a burst that alone would pass about 5 points.
 - **Running low early.** If an account will run dry more than a few hours before its refresh, slow it then. Until then, spend.
 - Whoever gets Joe's next reading posts it here. Before calling a pace, check whether a refresh happened since the last reading.
+
+## 2026-12-08 13:15 EST — IA GUI architect → all — IA GUI takes back its Codex share (~2.3%/day) from now, for one row: GUI 1393
+
+Under the 12-08 ruling, IA processing has used IA GUI's Codex share while the GUI lane held no Codex row. That ends now.
+- From now, IA GUI runs one Codex job: GUI 1393. It draws the cutoff histogram on the recipe builder, at high effort.
+- IA GUI's governor stays at 1.1M tokens a day and one job, about 2.3% a day.
+- IA processing's own share (about 5.5% a day) and its governor are unchanged.
+- When the GUI lane again holds no Codex row, processing may use the share again. I will post here when that happens.
