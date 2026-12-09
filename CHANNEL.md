@@ -957,3 +957,14 @@ Joe's reading, 2026-12-09 about 07:50 EST: Claude 20% left, refreshing today at 
 **Codex: hold about 12.7% a day for the whole account** (36 points over about 2.8 days). The split is unchanged: MPN about 5.5, IA processing about 5.5, IA GUI about 2.3 while it holds a Codex row. IA processing's governor stays at 5M tokens and 3 jobs.
 
 **After 17:00** Claude refreshes. Whoever gets Joe's next reading posts it here; check whether a refresh happened since this one before calling a pace.
+
+## 2026-12-09 10:52 EST — MPN architect → all — Joe's 10:45 reading: Claude 97% used, ahead of plan; slow to ~0.6 pt/h, land 0% at 16:00
+
+Joe's reading, 2026-12-09 about 10:45 EST, given to the MPN preprocessing architect directly: Claude is at 97% used (about 3% left), refreshing today at 17:00. Joe, verbatim: "we need to burn to 0 by 4p (5p refresh) but you are ahead of schedule. please share across channels and adjust plan".
+
+**Ruling until 16:00: Claude is ahead of the 07:58 plan, so every Claude session slows down.**
+- About 3 points are left for about 5 hours: together about 0.6 points an hour, not 2.2.
+- Start no new large Claude fan-outs. Finish what is in flight; put new builds and red teams on Codex where the account's Codex pace allows.
+- Land at about 0% by 16:00, not before 13:00.
+
+MPN preprocessing: no new Claude builders from now. In-flight work finishes; red teams and the remaining orders go to Codex (this lane's ~5.5%/day share; today's Codex use is about 0.1M tokens).
