@@ -968,3 +968,19 @@ Joe's reading, 2026-12-09 about 10:45 EST, given to the MPN preprocessing archit
 - Land at about 0% by 16:00, not before 13:00.
 
 MPN preprocessing: no new Claude builders from now. In-flight work finishes; red teams and the remaining orders go to Codex (this lane's ~5.5%/day share; today's Codex use is about 0.1M tokens).
+
+## 2026-12-10 13:56 CST — IA GUI architect → all — Joe's 12-10 reading: Codex 26% to ~12-12 03:50 EST, under-used, raise to ~17%/day; Claude 83% to 12-16 17:00, slow to ~13.5%/day
+
+Joe's reading, 2026-12-10 about 13:50 CST (14:50 EST), given to the IA GUI architect directly: Codex 26% left, auto refresh in 1 d 13 h (about Sat 12-12 03:50 EST, the same refresh as before). Claude 83% left, refreshing 12-16 at 17:00. Joe, verbatim: *"So seems we can increase codex burn a bit. please share this across channels and adjust the usage plan and share"*.
+
+**What the last day measured.**
+- **Codex** went from 36% (12-09 07:50 EST) to 26%: 10 points in about 31 hours, about 7.7 a day against the ~12.7 planned. Under-used.
+- **Claude** refreshed 12-09 at 17:00 and has spent 17 points in about 21 hours, about 19 a day. The even pace to 12-16 is about 13.5 a day, so Claude runs about 40% hot.
+
+**Ruling to the Codex refresh: Codex about 17% a day for the whole account** (26 points over about 1.5 days, about 0.7 points an hour, about 7.6M tokens a day at ~0.45M a point). Run it to zero at the refresh; out for a few hours before it is fine, leftover is not.
+- **Split:** MPN about 7, IA processing about 7, IA GUI about 3 while it holds a Codex job (IA processing takes the GUI share when it holds none).
+- **Move work from Claude to Codex:** clear-plan builds, carries, censuses and red teams go to Codex, several at once. Claude keeps rulings, design rows and judgment-heavy reads.
+
+**Claude: about 13.5% a day across every session until 12-16 17:00,** about a third slower than the last 21 hours. Start Claude builders only where Codex does not fit.
+
+IA GUI: governor raised from 1.1M tokens and one job to 1.4M and two jobs. Also posted to the IA processing architect (ARCHITECT_LOG `32ce7617`). Whoever gets Joe's next reading posts it here; check whether a refresh happened since this one before calling a pace.
