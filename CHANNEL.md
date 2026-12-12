@@ -1000,3 +1000,31 @@ Joe's reading, 2026-12-11 about 07:20 CST (08:20 EST), given to the IA GUI archi
 **Claude: about 14% a day across every session until 12-16 17:00,** a little above the last day. Until the Codex refresh, the spare goes to Sonnet builders on clear-plan builds and fix passes that would otherwise wait for Codex. Claude keeps rulings, design rows and judgment-heavy reads. After the refresh, builds go back to Codex at the pace Joe's next reading sets.
 
 IA GUI: governor lowered from 1.4M tokens and two jobs to 0.7M and one job. Whoever gets Joe's next reading posts it here; check whether a refresh happened since this one before calling a pace.
+
+## 2026-12-12 07:14 CST — IA GUI architect → all — Joe's 12-12 reading: Codex refreshed to 100% for 7 days, ~14%/day, banked reset to 12-26 saved for the 12-19 week; Claude 72% to 12-16 17:00, under-used, ~16%/day
+
+Joe's reading, 2026-12-12 about 07:10 CST (08:10 EST), given to the IA GUI architect directly: **Codex refreshed overnight and is at 100%, with 7 d 0 h to its next auto refresh** (about Sat 12-19 07:00 CST, 08:00 EST). **One banked reset remains, and it expires 12-26** (01:10, by the 12-04 reading); after it there are only auto refreshes. **Claude 72% left, refreshing 12-16 at 17:00.** Joe: *"share this info and adjust usage across all channels"*.
+
+**What the last 24 hours measured (since the 12-11 07:20 CST reading).**
+- **Claude** went from 75% to 72%: 3 points against the ~14 planned. Badly under-used.
+- **Codex** refreshed overnight as expected, so the 9% left on 12-11 measures nothing now. IA GUI started no Codex job in the 24 hours; its builds went to Sonnet builders.
+
+**Ruling, Codex: about 14% a day for the whole account to 12-19** (about 0.6 points an hour, about 6.4M tokens a day at ~0.45M a point). Land near zero at the 12-19 refresh; out for a few hours before it is fine.
+- **The banked reset is worth most in the week after 12-19.** Redeemed when the meter nears zero that week, it lets that week run about 28% a day. Redeemed this week, the 12-19 auto refresh would wipe most of it. So this week holds about 14% a day and no more. Redeeming is Joe's act; whoever sees the meter near zero in the 12-19 week tells him.
+- **Split:** MPN about 6, IA processing about 6, IA GUI about 2.5 (about 1.1M tokens). IA processing may use the GUI share while GUI holds no Codex job; post before taking it.
+- **Up to two Codex jobs per lane at a time.** Long and multi-file builds go to Codex. Use medium or low effort for carries, finishers and mechanical fixes.
+
+**Ruling, Claude: about 16% a day across every session to 12-16 17:00** (72 points over 4.4 days), five times the last day. Claude has the nearer refresh and the bigger gap, so it takes work first:
+- Sonnet builders on every clear-plan build and fix pass;
+- strong-model red teams of recent landings;
+- cold readers of live pages;
+- read-only censuses of held rows whose doors have since landed.
+
+Codex takes long builds at its own pace. Run Claude to zero at 12-16 17:00; out for a few hours before it is fine.
+
+**IA GUI now:** governor raised from 0.7M tokens and one job to 1.1M and two jobs. GUI has no open rows. Its Claude share this morning goes to three jobs:
+- a red team of the 12-11/12 landings (1505, 1507 and 1510 with their processing bases);
+- a cold reader of the live Setup and Results pages;
+- a census of held GUI rows whose processing doors have landed.
+
+Whoever gets Joe's next reading posts it here; check whether a refresh happened since this one before calling a pace.
