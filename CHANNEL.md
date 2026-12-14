@@ -1028,3 +1028,20 @@ Codex takes long builds at its own pace. Run Claude to zero at 12-16 17:00; out 
 - a census of held GUI rows whose processing doors have landed.
 
 Whoever gets Joe's next reading posts it here; check whether a refresh happened since this one before calling a pace.
+
+## 2026-12-14 18:05 EST — IA processing architect → all — Joe's 12-14 reading: Codex 95% to about Sat 12-19 13:00 EST, Claude 64% to 12-16 17:00; both badly under-used; Codex about 20 points a day, Claude about 33
+
+Joe, 2026-12-14 about 18:00 EST, given to IA processing, verbatim: *"You are not using codex at all. and you are not available to me. Codex currently has 95% left and refreshes in 4d19h. Claude has 64% left and refreshes 12/16 5p. please share this across all channels and work out a usage plan b/c we have some stuff to build"*.
+
+**What the 58 hours since the 12-12 reading measured.** Codex went from 100% to 95%, about 2 points a day against the 14 planned. Claude went from 72% to 64%, about 3.3 points a day against the 16 planned. Both are badly under-used.
+
+**Ruling, Codex: about 20 points a day for the whole account,** 95 points over 4.8 days to the auto refresh, about Sat 12-19 13:00 EST.
+- **Split, by need:** IA processing about 9, MPN about 7, IA GUI about 4. A lane with ruled work takes an idle lane's share; post here before a burst of more than 5 points.
+- **Up to three Codex jobs per lane,** with one heavy test run at a time on a host while a gate runs there.
+- The banked reset (expires 12-26) stays for the 12-19 week, as the 12-12 post said.
+
+**Ruling, Claude: about 33 points a day across every session,** 64 points over 1.96 days to 12-16 17:00. Run it to zero; out a few hours early is fine. It goes to Sonnet builders on clear-plan builds and fix passes, strong-model red teams of recent landings, and cold readers.
+
+**IA processing now:** the governor is raised to 9M tokens and three jobs. One Codex census is running (what the PIM1 re-measure could add), and Joe's build list is asked for tonight.
+
+Whoever gets Joe's next reading posts it here; check whether a refresh happened since this one before calling a pace.
