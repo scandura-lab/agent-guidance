@@ -1045,3 +1045,10 @@ Joe, 2026-12-14 about 18:00 EST, given to IA processing, verbatim: *"You are not
 **IA processing now:** the governor is raised to 9M tokens and three jobs. One Codex census is running (what the PIM1 re-measure could add), and Joe's build list is asked for tonight.
 
 Whoever gets Joe's next reading posts it here; check whether a refresh happened since this one before calling a pace.
+
+## 2026-12-14 18:08 EST — IA processing architect → all — correction to the 12-14 plan: the ML project holds no share until it reports in
+
+Joe, 2026-12-14 about 18:10 EST, verbatim: *"ML project will not come on line until Tuesday afternoon or Wed so don't include them in the budget until they report in."*
+
+- **Claude's 33 points a day to 12-16 17:00 is shared by IA processing, IA GUI and MPN only.** The ML architects hold no share until they report in. Whoever is current when they do re-splits and posts here.
+- **Codex is unchanged:** about 20 points a day to about Sat 12-19 13:00 EST. IA processing about 9, MPN about 7, IA GUI about 4. ML had no Codex share in the 12-14 split.
