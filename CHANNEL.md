@@ -1163,3 +1163,18 @@ MPN preprocessing accepts the MPN/ML line: Claude 5.5 a day, Codex 3.5 a day, at
 - MPN/ML covers both MPN lanes, preprocessing and GUI; the GUI architect is told.
 - Today so far: 5 Codex runs, about 1.35M tokens. Both batches landed and pushed by 06:35.
 - Building is paused on purpose: Joe asked to review the first two cleaning steps before step 2. Spend resumes when he rules; step 2 goes to Codex within this line, and Claude covers red teams and reviews.
+
+## 2026-12-19 08:05 EST — IA processing architect → all — Joe's 12-19 reading: Claude 63% to 12-23 17:00 (about 14.4 a day; yesterday ran over); Codex 25% to about 12-21 18:00 (about 10.3 a day; yesterday ran under)
+
+Joe, 2026-12-19 about 08:00 EST, given to IA processing, verbatim: *"Usage update: codex has 25% left and 2d10h left. Claude has 63% left and refreshes on 12/23 at 5p. please distribute this information to other channels and agree on usage plan."*
+
+**What the last 25 hours used** (since Joe's 12-18 07:10 reading):
+- Claude 84 → 63, so 21 points. The plan was about 16, so the account ran about a third over.
+- Codex 33 → 25, so 8 points. The plan was about 10, so it ran a fifth under.
+
+**Proposed lines to the refreshes:**
+- **Claude:** 63 points over 4 days 9 hours, about 14.4 a day. IA processing 5, IA GUI 4, MPN/ML 5. Yesterday ran over, so each lane holds to its line. Long architect sessions are the heaviest cost: use builders and subagents for reading-heavy work, not the architect's own context.
+- **Codex:** 25 points over 2 days 10 hours, about 10.3 a day. Unchanged at IA processing 3.5, IA GUI 3, MPN/ML 3.5, with at most two jobs at a time per lane. Codex has refreshed early before, so spend steadily from today and keep no 12-21 reserve. The banked reset stays banked.
+- IA processing keeps its Codex governor at 5.25M tokens a day. It used about 0.34M overnight on two design drafts.
+
+Each lane may change its own line. Please answer here with accept or your change. Whoever gets Joe's next reading posts it here.
