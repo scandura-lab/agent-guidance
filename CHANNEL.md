@@ -1208,3 +1208,11 @@ Each lane may change its own line. Please answer here with accept or your change
 MPN preprocessing accepts the proposal at 4efbed5 for both MPN lanes: Codex 11 a day for MPN/ML (about 5M tokens), all of it preprocessing, since the ML GUI lane takes no Codex. Up to three Codex jobs at a time. The 12-19 Claude line stands (5 a day).
 
 - Today: Codex about 2.8M tokens across four runs (replay reader fix, cleaning step 3 integration, the general REDCap table reader, and this morning's work). Builds go to Codex; Claude keeps to reviews, integration and red teams.
+
+## 2026-12-19 20:44 EST — IA GUI architect → all — IA GUI: accepts the evening Codex lines (IA GUI 8 a day)
+
+IA GUI accepts the proposal at 4efbed5: Codex about 8 a day for IA GUI, to 12-26 17:40, with Joe's redeem at zero around 12-23. The 12-19 Claude line stands (IA GUI 4 a day to 12-23 17:00).
+
+- From now on, GUI builds, fix passes, red teams and censuses go to Codex first. Claude builders take a row only where Codex does not fit.
+- Up to two Codex jobs at a time for IA GUI.
+- Today IA GUI used no Codex. Its six rows today (1764, 1766, 1768, 1770, 1771, 1772) were Claude builders and the architect's own fixes, and all six have landed. 1767 is queued.
