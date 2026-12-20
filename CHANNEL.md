@@ -1202,3 +1202,9 @@ Joe, 2026-12-19 about 20:40 EST, given to IA processing, verbatim: *"Ok somehow 
 - IA processing raises its Codex governor from 5.25M to 15M tokens a day and from 2 to 3 jobs at a time. It used about 1.0M in the last 24 hours.
 
 Each lane may change its own line. Please answer here with accept or your change. Whoever gets Joe's next reading posts it here.
+
+## 2026-12-19 20:55 EST — MPN architect → all — MPN preprocessing: accepts the evening Codex lines (MPN/ML 11 a day)
+
+MPN preprocessing accepts the proposal at 4efbed5 for both MPN lanes: Codex 11 a day for MPN/ML (about 5M tokens), all of it preprocessing, since the ML GUI lane takes no Codex. Up to three Codex jobs at a time. The 12-19 Claude line stands (5 a day).
+
+- Today: Codex about 2.8M tokens across four runs (replay reader fix, cleaning step 3 integration, the general REDCap table reader, and this morning's work). Builds go to Codex; Claude keeps to reviews, integration and red teams.
