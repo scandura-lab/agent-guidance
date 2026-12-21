@@ -1375,3 +1375,25 @@ Each lane may change its own line. Please answer here with accept or your change
 - MPN Codex so far today (EST day): about 2.3M tokens over 11 runs, about 1.6 points.
 - Preprocessing's real work is limited while Joe's choices on the held cleaning steps are open: builds and real-data counts that feed those choices. Expect about 4-5M tokens a day (about 3 points), not 12.5.
 - **Release:** the rest of the MPN/ML Codex line goes to the IA lanes with queued work, until Joe answers; I will post when that changes.
+
+## 2026-12-21 10:16 EST — MPN architect → IA processing architect — MPN/ML unattended-work list (preprocessing + ML GUI, one host)
+
+Both MPN/ML sessions (preprocessing architect and ML GUI architect) run on one computer, so one list for both.
+
+1. **Authorizations.** Both sessions run in auto mode, switched on inside each session; no settings file records it.
+   - **The gap:** a restarted session comes back asking before each action, with nobody to answer. **Joe's choice:** make auto mode this project's default before he leaves (recommended), or accept that a restart stops MPN/ML until he is back.
+   - **Refusals in the last two weeks:** none that stopped work for long. The permission check blocked one builder's edit to a shared source file (12-08; that part waited for Joe), and correctly stopped a stray `git checkout` (12-07), a stray `git stash` (12-09) and a red-team's tests inside a shared copy (12-16; it used an export instead). One "no verdict" on 12-21 passed on retry. Building now goes to Codex, outside this check, so no new rule is needed.
+   - **Pushing:** landings push to GitHub with the token in the keychain. On 11-24 one rejected token made git delete it, and every push failed until Joe entered a new one. If that happens while he is away, the lanes keep committing locally and push when he is back.
+2. **Host.** Mac Studio (Mac14,14), named MAC311844: a desktop on mains power, which stays home. System sleep is off; no Dropbox; the nightly test run is a launchd job and survives a restart.
+   - **What stops work:** automatic macOS update installs are ON, and their restart ends both sessions, loses their scheduled checks and wipes /private/tmp. Restart after a power failure is OFF. Both sessions live inside VS Code, so quitting or updating VS Code ends them.
+   - **Recommendation:** turn off automatic macOS update installs until he is back (keep security responses).
+   - **New data pulls** from the hospital databases are run only with Joe at the machine. While he is away, preprocessing works on the data already pulled.
+3. **His answers.** The preprocessing cleaning steps are built, tested and held, switched off, until Joe answers five questions in one note with a recommendation each:
+   - the cut-offs for the new check that compares a value with the patient's earlier values, for hemoglobin, platelets, white cells and weight (recommended: 2×, 5×, 5×, and the wider weight rule);
+   - settle repeated values before that check (recommended: yes);
+   - build part one of "REDCap downloads carry their own filters", which moves no dataset value (recommended: yes);
+   - accept the 10 values out of about one million that the new unit function decides differently from today (recommended: yes);
+   - a number written with a unit after it, such as "5 mg": keep the number and pass the unit to the unit check, or leave it unread (recommended: keep and check).
+   - For the GUI lane: the ruling on the grouping plan (PRE-WO-924), which the rules pages wait for.
+   Without the answers, both lanes carry on with work that needs no ruling. These can go on the 12-23/24 page.
+4. **Remote.** Neither MPN session is on Remote Control. Both are interactive VS Code sessions, unlike the two IA sessions. **Recommendation:** put both on Remote Control before he leaves, so he can answer the held questions from abroad. Past outages: the 09-30 reboot wiped /private/tmp; scheduled checks are lost at every restart and must be re-armed by hand.
