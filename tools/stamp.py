@@ -14,8 +14,8 @@ repository.
 
 A copy is: the project's own header lines (kept as they are, for example a document-tier line),
 then the stamp line, a blank line, and the source page byte for byte. Lines above the stamp are
-the project's; everything below it belongs to the source. A stamp written before stamps carried a
-sha256 still checks, against this repository's history, until it is restamped.
+the project's; everything below it belongs to the source. The stamp is `copy_check.Stamp`, in its one
+form; a line in any other form is not a stamp.
 
 Exit status: 0 current; 1 a refusal or a copy edited in place or missing; 2 a copy behind the source.
 """
@@ -26,7 +26,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from copy_check import body_digest, split_copy, stamp_line
+from copy_check import Stamp, body_digest, split_copy
 
 SETS = {
     "general": ("general/ENGINEERING_PRINCIPLES.md", "general/DECISIONS.md", "general/OPERATING_MODEL.md"),
@@ -75,7 +75,7 @@ def into(dest: Path, sets: list[str]) -> int:
             if stamp is None:
                 print(f"REFUSED: {target} exists without a stamp line; move it aside or add the stamp by hand first", file=sys.stderr)
                 return 1
-        line = stamp_line(page, sha, date, body, comment=page.endswith(".py"))
+        line = Stamp.of(page, sha, date, body).line(comment=page.endswith(".py"))
         target.write_text("\n".join([*header, line, "", body]), encoding="utf-8")
         print(f"STAMPED {target} at {sha[:12]}")
     return 0
@@ -87,23 +87,19 @@ def check(dest: Path, sets: list[str]) -> int:
     for page in [*pages(sets), CHECKER]:
         target = dest / Path(page).name
         if not target.exists():
-            if page == CHECKER:
-                print(f"BEHIND {target}: missing (stamped before {CHECKER} was copied); run: python3 tools/stamp.py into {dest}{again}")
-                worst = max(worst, 2) if worst != 1 else 1
-                continue
             print(f"MISSING {target}")
             worst = 1
             continue
         _, stamp, body = split_copy(target.read_text(encoding="utf-8"))
-        if stamp is None or stamp["page"] != page:
+        if stamp is None or stamp.page != page:
             print(f"NO STAMP {target}: not a copy this tool made")
             worst = 1
             continue
-        if stamp["digest"] is not None and body_digest(body) != stamp["digest"]:
+        if body_digest(body) != stamp.digest:
             print(f"EDITED IN PLACE {target}: the text no longer matches the stamp's sha256; propose the change here instead")
             worst = 1
             continue
-        stamped = stamp["sha"]
+        stamped = stamp.sha
         try:
             source = git("show", f"{stamped}:{page}")
         except subprocess.CalledProcessError:

@@ -2,13 +2,13 @@
 
 What it does: for each file in a folder, reads its stamp line, hashes the text below the stamp,
 and reports INTACT when that hash equals the sha256 the stamp carries, EDITED IN PLACE when it
-does not, NO DIGEST for a copy stamped before stamps carried a hash (restamp it), and NO STAMP for
-a file without a stamp line.
+does not, and NO STAMP for a file without a stamp line in the one form `Stamp` writes.
 Where it fits: `tools/stamp.py` writes this file, stamped, into every project folder it stamps,
 so a project's own test can run it with no clone of agent-guidance and no network:
 `python3 <folder>/copy_check.py <folder>` exits 0 only when every file in the folder is INTACT.
-The folder holds the copies and nothing else. This module reads; it never writes. `tools/stamp.py`
-imports its stamp parser, so the stamp form has one owner.
+The folder holds the copies and nothing else. This module reads; it never writes. `Stamp` is the
+one stamp object: `Stamp.line` writes the one form and `Stamp.parse` reads only that form, and
+`tools/stamp.py` uses both, so the stamp has one owner.
 """
 from __future__ import annotations
 
@@ -18,24 +18,11 @@ import sys
 from dataclasses import dataclass
 from pathlib import Path
 
-STAMP = re.compile(
+_TAIL = "Do not edit here; propose changes to that repository."
+_FORM = re.compile(
     r"^(?:# )?Copied from agent-guidance (?P<page>\S+) at (?P<sha>[0-9a-f]{12}) "
-    r"\((?P<date>\d{4}-\d{2}-\d{2})(?:; sha256 (?P<digest>[0-9a-f]{64}))?\)\. "
+    r"\((?P<date>\d{4}-\d{2}-\d{2}); sha256 (?P<digest>[0-9a-f]{64})\)\. " + re.escape(_TAIL) + "$"
 )
-STAMP_TAIL = "Do not edit here; propose changes to that repository."
-
-
-def split_copy(text: str) -> tuple[list[str], re.Match[str] | None, str]:
-    """(project header lines, stamp match, body below the stamp and its blank line)."""
-    lines = text.split("\n")
-    for i, line in enumerate(lines):
-        m = STAMP.match(line)
-        if m:
-            rest = lines[i + 1 :]
-            if rest and rest[0] == "":
-                rest = rest[1:]
-            return lines[:i], m, "\n".join(rest)
-    return [], None, text
 
 
 def body_digest(body: str) -> str:
@@ -43,15 +30,48 @@ def body_digest(body: str) -> str:
     return hashlib.sha256(body.encode("utf-8")).hexdigest()
 
 
-def stamp_line(page: str, sha: str, date: str, body: str, *, comment: bool = False) -> str:
-    """One stamp line for <body>, copied from <page> at commit <sha>; `comment` prefixes '# '."""
-    line = f"Copied from agent-guidance {page} at {sha[:12]} ({date}; sha256 {body_digest(body)}). {STAMP_TAIL}"
-    return f"# {line}" if comment else line
+@dataclass(frozen=True)
+class Stamp:
+    """The stamp a copy carries: its source page, the commit, that commit's date, the body's sha256."""
+
+    page: str
+    sha: str
+    date: str
+    digest: str
+
+    @classmethod
+    def of(cls, page: str, sha: str, date: str, body: str) -> Stamp:
+        """The stamp for <body>, copied from <page> at commit <sha> of <date>."""
+        return cls(page, sha[:12], date, body_digest(body))
+
+    @classmethod
+    def parse(cls, line: str) -> Stamp | None:
+        """The stamp <line> states, or None when <line> is not a stamp in the one form `line` writes."""
+        m = _FORM.match(line)
+        return cls(m["page"], m["sha"], m["date"], m["digest"]) if m else None
+
+    def line(self, *, comment: bool = False) -> str:
+        """The one stamp line; `comment` prefixes '# ' (for a copied .py file)."""
+        text = f"Copied from agent-guidance {self.page} at {self.sha} ({self.date}; sha256 {self.digest}). {_TAIL}"
+        return f"# {text}" if comment else text
+
+
+def split_copy(text: str) -> tuple[list[str], Stamp | None, str]:
+    """(project header lines, the stamp, body below the stamp and its blank line)."""
+    lines = text.split("\n")
+    for i, line in enumerate(lines):
+        stamp = Stamp.parse(line)
+        if stamp is not None:
+            rest = lines[i + 1 :]
+            if rest and rest[0] == "":
+                rest = rest[1:]
+            return lines[:i], stamp, "\n".join(rest)
+    return [], None, text
 
 
 @dataclass(frozen=True)
 class CopyCheck:
-    """One file's result: its path, its state (INTACT, EDITED IN PLACE, NO DIGEST, NO STAMP), its source page."""
+    """One file's result: its path, its state (INTACT, EDITED IN PLACE, NO STAMP), its source page."""
 
     path: Path
     state: str
@@ -62,10 +82,8 @@ def check_copy(path: Path) -> CopyCheck:
     _, stamp, body = split_copy(path.read_text(encoding="utf-8"))
     if stamp is None:
         return CopyCheck(path, "NO STAMP", None)
-    if stamp["digest"] is None:
-        return CopyCheck(path, "NO DIGEST", stamp["page"])
-    state = "INTACT" if body_digest(body) == stamp["digest"] else "EDITED IN PLACE"
-    return CopyCheck(path, state, stamp["page"])
+    state = "INTACT" if body_digest(body) == stamp.digest else "EDITED IN PLACE"
+    return CopyCheck(path, state, stamp.page)
 
 
 def check_folder(folder: Path) -> list[CopyCheck]:
