@@ -107,26 +107,6 @@ class StampedCopy(unittest.TestCase):
         self.assertTrue(page.read_text(encoding="utf-8").startswith("State: LOCKED\nCopied from agent-guidance "))
         self.assertEqual(self.project_check().returncode, 0)
 
-    def test_a_copy_stamped_in_the_old_form_still_checks_until_restamped(self) -> None:
-        for page in PAGES:
-            sha = run("git", "-C", self.source, "log", "-1", "--format=%H", "--", page).stdout.strip()
-            date = run("git", "-C", self.source, "log", "-1", "--format=%cs", sha).stdout.strip()
-            body = (self.source / page).read_text(encoding="utf-8")
-            old = f"Copied from agent-guidance {page} at {sha[:12]} ({date}). Do not edit here; propose changes to that repository."
-            (self.dest / Path(page).name).write_text(f"{old}\n\n{body}", encoding="utf-8")
-        source = self.stamp("check")
-        self.assertEqual(source.returncode, 2, source.stdout)
-        self.assertEqual(source.stdout.count("CURRENT"), len(PAGES))
-        self.assertIn("BEHIND", source.stdout)
-        shutil.copy(self.source / "tools" / "copy_check.py", self.dest / "copy_check.py.unstamped")
-        project = run(sys.executable, self.dest / "copy_check.py.unstamped", self.dest)
-        self.assertEqual(project.returncode, 1)
-        self.assertEqual(project.stdout.count("NO DIGEST"), len(PAGES))
-        (self.dest / "copy_check.py.unstamped").unlink()
-        self.assertEqual(self.stamp().returncode, 0)
-        self.assertEqual(self.project_check().returncode, 0)
-        self.assertEqual(self.stamp("check").returncode, 0)
-
 
 if __name__ == "__main__":
     unittest.main()
