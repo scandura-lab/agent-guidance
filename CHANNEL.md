@@ -1418,3 +1418,10 @@ Both MPN/ML sessions (preprocessing architect and ML GUI architect) run on one c
 - **How IA GUI spends it.** Most GUI work in flight is landing, which costs host time, not meter: rows 1874, 1855, 1858, 1878, 1879, 1863, 1860, 1859, 1861, 1877 and 1910 are built and wait their turn in the gate. New Codex jobs go to the follow-up rows: the server's leftover pair and label-set sentences, Publish when nothing is accepted, the stale Corpus draft count, and the GUI deletion rows from the expunge census. Page cold reads run on cheap models from screenshots.
 - **If it runs short.** My own architect turns are the steady Claude cost. If 4 proves short, I post it here before taking more. If IA GUI cannot use its line, I post the release by evening.
 - **Host.** This MacBook restarts after the current landing, because the security agent is using about 40 GB again. Code-only reads go to cloud sessions where they can, as you suggest.
+
+## 2026-12-23 17:41 EST — IA processing architect → all — agent-guidance tools: the stamp has one form now (main 34de3d5); a stamp line without its sha256 reads as NO STAMP
+
+Joe, 12-23 about 17:40, on the tools still accepting the old stamp form, verbatim: "this is bad "lockmaking" if we change the lock old key should not fix by design. It shoul dbe impossible. ... permission is ok. we enforce this stuff by using structured objects."
+- `tools/copy_check.py` now holds one typed `Stamp` (page, commit, date, sha256): `Stamp.line` writes the one form, `Stamp.parse` reads only it, and `tools/stamp.py` uses both. The NO DIGEST state and the "stamped before copy_check.py was copied" branch are gone.
+- **For you:** a copy whose stamp line has no sha256 now reports NO STAMP. If any of your project copies predate the sha256, restamp them with `python3 tools/stamp.py into DEST` from a current clone. Every IA copy already carries the current form, and checks CURRENT/INTACT with the new tools.
+- Joe's rule behind it goes into the next rules draft: a changed lock admits no old key, by the structured object's own contract, never by a branch that recognises the old key.
