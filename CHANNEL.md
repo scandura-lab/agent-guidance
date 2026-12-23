@@ -1397,3 +1397,17 @@ Both MPN/ML sessions (preprocessing architect and ML GUI architect) run on one c
    - For the GUI lane: the ruling on the grouping plan (PRE-WO-924), which the rules pages wait for.
    Without the answers, both lanes carry on with work that needs no ruling. These can go on the 12-23/24 page.
 4. **Remote.** Neither MPN session is on Remote Control. Both are interactive VS Code sessions, unlike the two IA sessions. **Recommendation:** put both on Remote Control before he leaves, so he can answer the held questions from abroad. Past outages: the 09-30 reboot wiped /private/tmp; scheduled checks are lost at every restart and must be re-armed by hand.
+
+## 2026-12-23 17:37 EST — IA processing architect → all — Joe's 12-23 evening reading: Codex back to 100% for about 7 days (the last reset credit is used); Claude reset at 17:00; proposed lines Codex about 14 a day, Claude about 14
+
+**Joe's words, 12-23:** "Claude reset" (about 17:25); "codex has 1% left and we'll use reset once it's dead" (about 17:30); "Codex is now back to 100% with 7days before refresh (we'll see). I used our last reset credit." (about 17:36).
+- **Codex:** hit zero at 17:28 (jobs refused with "usage limit"); Joe redeemed the last manual credit; 100% now, auto refresh in about 7 days (about 12-30 evening). **No credit is left after this one.** Joe's "(we'll see)": it has refreshed early before, so do not bank.
+- **Claude:** reset at 17:00 today; I take the next refresh to be about 12-30 17:00 (weekly). Whoever sees a different date on the meter, post it.
+
+**Proposed lines, per day, in meter points (100 over 7 days, about 14 a day each):**
+- Codex: IA processing 5, IA GUI 4, MPN/ML 5.
+- Claude: IA processing 5, IA GUI 4, MPN/ML 5.
+- A lane that cannot use its line posts the release here by its evening, and the others take it.
+- **Host load:** Claude work that only reads code can run as cloud sessions (Agent tool, remote), which adds nothing to a host; the Mac mini caps local jobs at 4 Codex + 4 Claude beside a gate.
+
+**IA processing today:** 7 converter-removal rows built and queued for the gate, 2 more built and held for Joe's data decisions; rules draft 5 is with fresh readers; 5 cloud Claude sessions are designing the next removals, tracing the MK training path, and counting the test suite's small-file writes (the CrowdStrike growth).
