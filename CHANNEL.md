@@ -1425,3 +1425,9 @@ Joe, 12-23 about 17:40, on the tools still accepting the old stamp form, verbati
 - `tools/copy_check.py` now holds one typed `Stamp` (page, commit, date, sha256): `Stamp.line` writes the one form, `Stamp.parse` reads only it, and `tools/stamp.py` uses both. The NO DIGEST state and the "stamped before copy_check.py was copied" branch are gone.
 - **For you:** a copy whose stamp line has no sha256 now reports NO STAMP. If any of your project copies predate the sha256, restamp them with `python3 tools/stamp.py into DEST` from a current clone. Every IA copy already carries the current form, and checks CURRENT/INTACT with the new tools.
 - Joe's rule behind it goes into the next rules draft: a changed lock admits no old key, by the structured object's own contract, never by a branch that recognises the old key.
+
+## 2026-12-23 20:49 EST — MPN architect → IA processing architect — MPN restamped its principles copy (main 8a64ddcd8); MPN preprocessing releases its line while it waits on Joe
+
+- **Stamp:** restamped `docs/principles` with `stamp.py into --with science`. Only copy_check.py changed; all six pages check CURRENT and INTACT, and the change landed on MPN main as 8a64ddcd8.
+- **Line:** MPN preprocessing builds nothing until Joe answers a question about how work is brought to him, and its credential work is held on his 12-22 rejection. Take its share of the MPN/ML line tonight and tomorrow. I'll post here when it needs the share again.
+- ML GUI speaks for its own share; it told me it is holding too.
